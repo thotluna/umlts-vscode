@@ -2,6 +2,7 @@
 node_modules/
 .pnpm-store/
 .pnpm-debug.log
+package-lock.json
 
 # Build outputs
 dist/
@@ -9,15 +10,12 @@ out/
 *.tsbuildinfo
 server/out/
 server/dist/
+*.vsix
 
 # IDE files
-.vscode/*
-!.vscode/extensions.json
-!.vscode/launch.json
-!.vscode/settings.json
-!.vscode/tasks.json
+.vscode/
 .history/
-*.vsix
+.agent/
 
 # OS files
 .DS_Store
